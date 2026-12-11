@@ -11,6 +11,12 @@ Der Anwender drueckt kurz auf den Taster, stimmt langsam ab und geht auf den **h
 
 Zusaetzlich ist eine `SWR`-Messung vorbereitet. Sie ist schon im Geraet vorhanden, soll aber vorerst nur nach Kalibrierung verwendet werden.
 
+## Über dieses Projekt
+
+Ein Hobbyprojekt eines Funkamateurs für Funkamateure – offen und nicht kommerziell. Es gibt keinen Support, keine Garantie und keinen Kundendienst.
+
+Wer eine Frage hat, darf mir gern schreiben. Ich antworte als Funkfreund, wenn ich kann – nicht als Dienstleistung.
+
 ## Foto
 
 ![Aufbau](images/image1.jpg)
